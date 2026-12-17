@@ -1,6 +1,6 @@
 # Personal software and cybersecurity portfolio
 
-These are AI-assisted personal practice projects using fictional examples. Each repository contains the source code, setup instructions, tests, and limitations. The GitHub Actions results below came from hosted runners, not my own Mac or NAS.
+This portfolio covers AI-assisted personal practice projects and an academic team project. The public personal repositories contain source code, setup instructions, tests, and limitations. Hosted GitHub Actions and local academic rehearsal results are identified separately.
 
 ## Backup Integrity Checker (Python)
 
@@ -20,8 +20,12 @@ Reads fictional sign-in logs and flags addresses with repeated failures. Support
 
 Previews file sorting, copies fictional documents into category folders, and checks copied contents using SHA-256. The read-only exact verification mode detects extra files and empty destination folders. The Release build, all 27 tests, and fictional CLI examples passed on hosted Linux, macOS, and Windows in [merged-main CI](https://github.com/KENNETH-R-THOMPSON/document-intake-automation/actions/runs/41357277707). Owner Mac/NAS testing and real document verification remain unverified.
 
+## AssetTrack Pulse (Python/Django; academic team project)
+
+Indiana University Southeast, CSCI-C308 Systems Analysis and Design, Fall 2026. My assigned Role C workstream covers the domain, data model and lifecycle behavior of an IT asset management application, including inventory, staff, custody history, device health and service desk workflows. I prepared an AI-assisted local rehearsal with 28 fictional assets, 40 staff members across five departments, and 23 simulated tickets. The rehearsal demonstrated data integrity, checkout and return rules, and closed-ticket transition validation; 49 asset/service desk automated tests passed locally. Additional Quick Assign and employee checkout restrictions were developed and validated in the isolated rehearsal copy. Team source and course materials remain private; the rehearsal is not a published production deployment.
+
 ## Sharing status
 
-These are public personal repositories suitable for reviewing code and limitations. LinkedIn Projects and Featured publication haven't been verified. School assignments, team work, patient records, credentials, and private documents stay outside public project repositories.
+The public personal repositories are suitable for reviewing code and limitations. The academic entry is a descriptive showcase only; team code and school assignments, patient records, credentials, and private documents stay outside public project repositories. LinkedIn Projects and Featured publication haven't been verified.
 
-Last reviewed: November 1, 2026.
+Personal repositories last reviewed November 1, 2026. Academic entry added December 17, 2026.
